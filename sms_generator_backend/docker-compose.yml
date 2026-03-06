@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: sms_generator_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: sms_generator
+    ports:
+      - "5432:5432"
+    volumes:
+      - sms_generator_pgdata:/var/lib/postgresql/data
+
+volumes:
+  sms_generator_pgdata:

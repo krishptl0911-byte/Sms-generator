@@ -1,0 +1,21 @@
+## Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+## Environments
+.venv/
+venv/
+env/
+.env
+
+## Local DB files
+sms_generator.db
+*.db
+*.sqlite
+*.sqlite3
+
+## OS / IDE
+Thumbs.db
+.vscode/
+.idea/
